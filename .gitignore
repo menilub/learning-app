@@ -1,0 +1,62 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# Claude Code
+.claude/
+
+# Playwright MCP
+.playwright-mcp/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backend (Java/Maven)
+backend/target/
+backend/*.jar
+backend/*.war
+backend/*.class
+backend/.mvn/
+backend/mvnw
+backend/mvnw.cmd
+
+# Spring Boot
+backend/*.log
+backend/logs/
+
+# Frontend (Node.js/npm)
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.cache/
+
+# Environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Test coverage
+coverage/
+*.lcov
+
+# Misc
+*.tmp
+*.temp
+.cache
+
+# Temporary test scripts
+test-*.mjs
+**/test-*.mjs
